@@ -1,0 +1,129 @@
+/* General font and base styling */
+html, body, h1, h2, h3, h4, h5 {
+  font-family: "Raleway", sans-serif !important;
+}
+
+body {
+  margin: 0;
+  background-color: #f1f1f1;
+}
+
+/* Grid layout for main + sidebar */
+.blog-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+  padding: 16px;
+}
+
+/* Blog post area */
+.blog-main {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Sidebar */
+.blog-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* Responsive grid layout */
+@media (max-width: 900px) {
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Header Styling */
+header.w3-container {
+  background-color: #ffffff;
+  padding: 48px 16px;
+  border-bottom: 1px solid #ccc;
+}
+
+header h1 {
+  font-size: 48px;
+  margin-bottom: 0;
+}
+
+header p {
+  margin-top: 8px;
+  font-size: 18px;
+  color: #666;
+}
+
+/* Blog Card Images */
+.w3-card-4 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Blog Post Titles */
+.w3-card-4 h3 {
+  font-size: 28px;
+  margin-top: 16px;
+}
+
+.w3-card-4 h5 {
+  color: #777;
+  font-weight: normal;
+}
+
+/* Read More Button Styling */
+.w3-button.w3-white.w3-border {
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+.w3-button.w3-white.w3-border:hover {
+  background-color: #eaeaea;
+}
+
+/* Sidebar Profile Image */
+.w3-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Sidebar About Section */
+.w3-container.w3-white h4 {
+  font-size: 22px;
+  margin: 16px 0 8px;
+}
+
+/* Popular Posts */
+ul.w3-ul img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+ul.w3-ul li {
+  border-bottom: 1px solid #eee;
+}
+
+/* Tag Styling */
+.w3-tag {
+  margin-right: 5px;
+  margin-bottom: 5px;
+  display: inline-block;
+}
+
+/* Footer Buttons and Layout */
+footer .w3-button {
+  margin-right: 10px;
+}
+
+footer {
+  text-align: center;
+  color: #eee;
+  font-size: 14px;
+  margin-top: 48px;
+}
+
